@@ -1,0 +1,12 @@
+{
+  "name": "nooriyaghadi-vet",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/site.mjs --build",
+    "sync": "node scripts/site.mjs --write",
+    "test": "node --check app.js && node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  }
+}
